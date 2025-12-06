@@ -1,5 +1,5 @@
-# NYC 311 Complaints Data Analysis  
-**Exploratory Data Analysis • Data Cleaning • Python • Pandas • Visualization**
+# NYC 311 Complaints Data Analysis ( + learning Copilot) 
+**Project learning to also use Copilot • Data Cleaning Exploratory Data Analysis • Data Cleaning • Python • Pandas • Visualization**
 
 This project analyzes real NYC 311 service request data (300,000+ rows) to uncover patterns in citizen complaints across New York City. It demonstrates skills in **data cleaning**, **feature engineering**, **groupby analysis**, **EDA**, and **data visualization** — all essential for Data Analyst and Data Scientist roles.
 
